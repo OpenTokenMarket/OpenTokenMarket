@@ -1,0 +1,20 @@
+name: Request a model / 申请模型
+description: A model you'd like to see on the market. 你希望在市场上看到的模型。
+labels: ["model request"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model and provider / 模型和服务商
+      placeholder: "Model name (provider) / 模型名称（服务商）"
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: What would you use it for? / 你会用它做什么？
+  - type: input
+    id: price
+    attributes:
+      label: A price you'd consider fair (optional) / 你认为合理的价格（可选）
+      placeholder: "USD per million input / output tokens / 每百万输入 / 输出 Token 的美元价格"

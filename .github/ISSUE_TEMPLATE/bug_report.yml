@@ -1,0 +1,53 @@
+name: Report a problem / 报告问题
+description: A call, a page or the desktop client doesn't work as expected. 调用、页面或桌面客户端没有按预期工作。
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Never paste API keys, passwords, login tokens, payment details or private conversations.**
+        感谢反馈。**请不要粘贴 API Key、密码、登录令牌、支付信息或私人对话。**
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen? / 问题出在哪里？
+      options:
+        - API call / API 调用
+        - Website or console / 网站或控制台
+        - Sharing a model / 分享模型
+        - Desktop client / 桌面客户端
+        - Billing or credits / 计费或额度
+        - Other / 其他
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect? / 发生了什么？你期望的结果是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 复现步骤
+      placeholder: |
+        1. ...
+        2. ...
+  - type: input
+    id: context
+    attributes:
+      label: Model, tool and time, with time zone / 模型、工具和时间（含时区）
+      placeholder: "MODEL_ID, Claude Code, 2026-11-29 14:05 UTC / MODEL_ID，Claude Code，2026-11-29 22:05 北京时间"
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message or call ID, redacted / 错误信息或调用 ID（请脱敏）
+      description: The X-TokenMarket-Call-ID response header helps us find the call. 响应头中的 X-TokenMarket-Call-ID 能帮我们找到这次调用。
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you submit / 提交前
+      options:
+        - label: I removed API keys, tokens and personal data. / 我已删除 API Key、令牌和个人信息。
+          required: true

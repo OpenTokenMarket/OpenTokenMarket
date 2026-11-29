@@ -1,0 +1,17 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions, ideas and stories / 提问、想法和使用故事
+    url: https://github.com/OpenTokenMarket/OpenTokenMarket/discussions
+    about: Ask how something works or share what you're building. 想了解某项功能，或分享你在做的东西，请到讨论区。
+  - name: Account, payment or refund / 账户、付款或退款
+    url: https://opentokenmarket.com/console/help
+    about: Get help with your own account in the console, or email support@opentokenmarket.com. 在控制台“帮助与反馈”处理个人账户问题，或发邮件到 support@opentokenmarket.com。
+  - name: Service status / 服务状态
+    url: https://opentokenmarket.com/status
+    about: Check whether the API and website are running normally. 查看 API 和网站是否正常运行。
+  - name: Documentation / 官方文档
+    url: https://opentokenmarket.com/docs
+    about: Getting started, endpoints, coding tools and the sharing guide. 快速开始、接口、编程工具和分享指南。
+  - name: Security issue / 安全问题
+    url: https://github.com/OpenTokenMarket/OpenTokenMarket/blob/main/SECURITY.md
+    about: Report vulnerabilities privately by email, not in a public issue. 请私下发邮件报告漏洞，不要公开提交。

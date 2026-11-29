@@ -1,0 +1,18 @@
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        What would make OpenTokenMarket more useful to you? 什么能让 OpenTokenMarket 对你更有用？
+  - type: textarea
+    id: situation
+    attributes:
+      label: Your situation / 你的场景
+      description: What were you trying to do, and what got in the way? 你想做什么？遇到了什么阻碍？
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / 你的想法

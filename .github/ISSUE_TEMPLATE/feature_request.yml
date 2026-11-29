@@ -1,0 +1,23 @@
+name: Suggest an improvement / 提出建议
+description: Something that would make OpenTokenMarket easier or more useful. 让 OpenTokenMarket 更好用、更有用的建议。
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do? / 你想做什么？
+      description: Describe the situation first, then the solution. 先描述场景，再说解决方案。
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help? / 怎样会更好？
+  - type: dropdown
+    id: role
+    attributes:
+      label: You mostly / 你主要
+      options:
+        - Use models / 使用模型
+        - Share a model / 分享模型
+        - Both / 两者都有

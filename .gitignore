@@ -1,0 +1,14 @@
+# Dependencies and local environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Never commit keys
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db

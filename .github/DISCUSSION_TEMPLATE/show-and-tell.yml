@@ -1,0 +1,18 @@
+title: "[Show] "
+labels: ["show and tell"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share what you built, or how OpenTokenMarket fits into your day. Please leave out keys and private data.
+        分享你做的东西，或 OpenTokenMarket 如何融入你的日常。请不要包含 Key 和隐私信息。
+  - type: textarea
+    id: story
+    attributes:
+      label: What you made or how you use it / 你做了什么，或你是怎么用的
+    validations:
+      required: true
+  - type: input
+    id: tools
+    attributes:
+      label: Models and tools / 使用的模型和工具

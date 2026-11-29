@@ -1,0 +1,17 @@
+OpenTokenMarket introduction repository: licensing
+
+1. Code examples in the examples/ folder are licensed under the MIT License.
+   See examples/LICENSE.
+
+2. Everything else in this repository, including the documentation and the
+   illustrations, is licensed under the Creative Commons Attribution 4.0
+   International License (CC BY 4.0):
+   https://creativecommons.org/licenses/by/4.0/
+
+   Attribution: "OpenTokenMarket (https://github.com/OpenTokenMarket/OpenTokenMarket)".
+
+3. The OpenTokenMarket name and logo (assets/brand/) are not licensed under
+   either license above. You may use them only to refer to OpenTokenMarket,
+   and not in a way that suggests endorsement or affiliation.
+
+Copyright (c) 2026 OpenTokenMarket

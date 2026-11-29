@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 720" width="1100" height="720" role="img" aria-labelledby="t d" xml:lang="en" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title id="t">Share, earn credits, create</title>
+<desc id="d">A circle with OpenTokenMarket at its center and three stages around it, joined clockwise: Share the AI you aren’t using; Earn credits for any model on the market; Create when an idea arrives. The cycle then repeats.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f7ff"/><stop offset="1" stop-color="#fff3e6"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+<clipPath id="frame"><rect width="1100" height="720" rx="28"/></clipPath>
+<linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cf0"/><stop offset="0.5" stop-color="#4f6bed"/><stop offset="1" stop-color="#0fa595"/></linearGradient>
+<radialGradient id="core" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#6f95ff"/><stop offset="1" stop-color="#2a377d"/></radialGradient>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1100" height="720" fill="url(#bg)"/>
+
+<circle cx="550" cy="380" r="306" fill="#4f6bed" opacity="0.10" filter="url(#soft)"/>
+<circle cx="550" cy="380" r="236" fill="none" stroke="#d9def5" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"/>
+<path d="M668.0 175.6 A236 236 0 0 1 786.0 380.0" fill="none" stroke="url(#ring)" stroke-width="5" stroke-linecap="round"/>
+<path d="M786.0 398.0 L797.0 378.0 L775.0 378.0 Z" fill="#4f6bed"/>
+<path d="M668.0 584.4 A236 236 0 0 1 432.0 584.4" fill="none" stroke="url(#ring)" stroke-width="5" stroke-linecap="round"/>
+<path d="M416.4 575.4 L428.2 594.9 L439.2 575.9 Z" fill="#4f6bed"/>
+<path d="M314.0 380.0 A236 236 0 0 1 432.0 175.6" fill="none" stroke="url(#ring)" stroke-width="5" stroke-linecap="round"/>
+<path d="M447.6 166.6 L424.8 167.1 L435.8 186.1 Z" fill="#4f6bed"/>
+<circle cx="550" cy="380" r="128" fill="#4f6bed" opacity="0.28" filter="url(#soft)"/>
+<circle cx="550" cy="380" r="112" fill="url(#core)" stroke="url(#ring)" stroke-width="3"/>
+<text x="550" y="388" font-size="23" font-weight="800" letter-spacing="-0.3" text-anchor="middle" fill="#ffffff">OpenTokenMarket</text>
+<circle cx="550.0" cy="144.0" r="74" fill="#7c5cf0" opacity="0.22" filter="url(#soft)"/>
+<circle cx="550.0" cy="144.0" r="64" fill="#ffffff" stroke="#7c5cf0" stroke-width="3"/>
+<path d="M547.7031999999999 118.8512 A28.0488 28.0488 0 1 0 567.6088 155.948 A21.7152 21.7152 0 1 1 547.7031999999999 118.8512 Z" fill="none" stroke="#7c5cf0" stroke-width="5.0" stroke-linejoin="round"/><path d="M556.96 119.64 Q584.8 115.0 588.28 142.84" fill="none" stroke="#7c5cf0" stroke-width="5.8" stroke-linecap="round"/><path d="M579.0 138.2 L588.28 147.48 L596.4 135.88" fill="none" stroke="#7c5cf0" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="642.0" y="74.0" font-size="34" font-weight="800" text-anchor="start" fill="#141a33">Share</text>
+<text x="642.0" y="108.0" font-size="25" text-anchor="start" fill="#4a5585">the AI you</text>
+<text x="642.0" y="138.0" font-size="25" text-anchor="start" fill="#4a5585">aren’t using</text>
+<circle cx="754.4" cy="498.0" r="74" fill="#0fa595" opacity="0.22" filter="url(#soft)"/>
+<circle cx="754.4" cy="498.0" r="64" fill="#ffffff" stroke="#0fa595" stroke-width="3"/>
+<path d="M754.3819952931276 463.2 Q762.0379952931276 490.344 789.1819952931276 498.0 Q762.0379952931276 505.656 754.3819952931276 532.8 Q746.7259952931277 505.656 719.5819952931276 498.0 Q746.7259952931277 490.344 754.3819952931276 463.2 Z" fill="#0fa595" opacity="1.0"/><path d="M783.3819952931276 459.71999999999997 Q785.9339952931276 468.768 794.9819952931276 471.32 Q785.9339952931276 473.872 783.3819952931276 482.92 Q780.8299952931276 473.872 771.7819952931276 471.32 Q780.8299952931276 468.768 783.3819952931276 459.71999999999997 Z" fill="#0fa595" opacity="0.8"/>
+<text x="844.4" y="514.0" font-size="34" font-weight="800" text-anchor="start" fill="#141a33">Earn credits</text>
+<text x="844.4" y="548.0" font-size="25" text-anchor="start" fill="#4a5585">for any model</text>
+<text x="844.4" y="578.0" font-size="25" text-anchor="start" fill="#4a5585">on the market</text>
+<circle cx="345.6" cy="498.0" r="74" fill="#e89a1c" opacity="0.22" filter="url(#soft)"/>
+<circle cx="345.6" cy="498.0" r="64" fill="#ffffff" stroke="#e89a1c" stroke-width="3"/>
+<path d="M331.69800470687244 517.72 C331.69800470687244 503.8 316.61800470687245 496.84 316.61800470687245 480.6 A29.0 29.0 0 1 1 374.61800470687245 480.6 C374.61800470687245 496.84 359.53800470687247 503.8 359.53800470687247 517.72 Z" fill="none" stroke="#e89a1c" stroke-width="5.8" stroke-linejoin="round"/><line x1="334.01800470687243" y1="528.16" x2="357.2180047068725" y2="528.16" stroke="#e89a1c" stroke-width="5.8" stroke-linecap="round"/><line x1="338.6580047068725" y1="537.44" x2="352.57800470687243" y2="537.44" stroke="#e89a1c" stroke-width="5.8" stroke-linecap="round"/>
+<text x="255.6" y="514.0" font-size="34" font-weight="800" text-anchor="end" fill="#141a33">Create</text>
+<text x="255.6" y="548.0" font-size="25" text-anchor="end" fill="#4a5585">when an idea</text>
+<text x="255.6" y="578.0" font-size="25" text-anchor="end" fill="#4a5585">arrives</text>
+</g>
+</svg>
